@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Resonance",
+    "slug": "personal-music-player",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#11131b"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.resonance.music",
+      "infoPlist": {
+        "UIBackgroundModes": ["audio", "background-processing"],
+        "NSMicrophoneUsageDescription": "This app uses microphone for voice search",
+        "NSPhotoLibraryUsageDescription": "This app accesses photo library for artwork"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#11131b"
+      },
+      "package": "com.resonance.music",
+      "permissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.MEDIA_CONTENT_CONTROL",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.WAKE_LOCK"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-file-system",
+      "expo-notifications",
+      "expo-task-manager",
+      "expo-background-fetch",
+      [
+        "react-native-track-player",
+        {
+          "playbackMode": "background"
+        }
+      ]
+    ],
+    "scheme": "resonance"
+  }
+}

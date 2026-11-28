@@ -1,0 +1,216 @@
+<!DOCTYPE html><html class="dark" lang="en" style="width: 390px; height: 1290px; overflow: hidden; position: relative;"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#131317;color:#e4e1e7;font-family:'Inter',sans-serif;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"inverse-primary":"#006e2e","on-tertiary":"#4e2600","surface-variant":"#353439","error":"#ffb4ab","tertiary":"#ffddc6","on-error":"#690005","primary-container":"#10e56a","on-primary-fixed-variant":"#005321","primary-fixed-dim":"#0ce469","surface-dim":"#131317","on-tertiary-fixed-variant":"#6b3b10","surface":"#131317","on-error-container":"#ffdad6","on-background":"#e4e1e7","secondary-fixed":"#e2e2e2","primary":"#6fff91","on-primary-fixed":"#002109","on-tertiary-fixed":"#2f1400","on-secondary-fixed":"#1a1c1c","on-primary":"#003915","secondary-fixed-dim":"#c6c6c7","on-secondary":"#2f3131","surface-tint":"#0ce469","on-secondary-container":"#b4b5b5","tertiary-fixed-dim":"#feb782","secondary":"#c6c6c7","on-secondary-fixed-variant":"#454747","secondary-container":"#454747","on-surface-variant":"#bacbb8","inverse-on-surface":"#303034","surface-container-highest":"#353439","surface-container-low":"#1b1b1f","on-tertiary-container":"#79471b","on-surface":"#e4e1e7","outline-variant":"#3c4a3c","primary-fixed":"#67ff8d","surface-container":"#1f1f23","surface-container-lowest":"#0e0e12","inverse-surface":"#e4e1e7","surface-container-high":"#2a292e","tertiary-fixed":"#ffdcc4","background":"#131317","outline":"#859583","error-container":"#93000a","tertiary-container":"#ffb883","on-primary-container":"#006128","surface-bright":"#39393d"},"borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},"spacing":{"margin-lg":"1.5rem","space-lg":"1.5rem","gutter":"1rem","margin":"1rem","space-xl":"2rem","space-xs":"0.25rem","space-sm":"0.5rem","gutter-sm":"0.5rem","space-md":"1rem"},"fontFamily":{"headline-xl-mobile":["Inter"],"label-md":["Inter"],"label-xs":["Inter"],"headline-xl":["Inter"],"body-sm":["Inter"],"headline-lg":["Inter"],"headline-sm":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"body-lg":["Inter"]},"fontSize":{"headline-xl-mobile":["28px",{"lineHeight":"34px","letterSpacing":"-0.025em","fontWeight":"800"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"label-xs":["10px",{"lineHeight":"12px","letterSpacing":"0.05em","fontWeight":"700"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.03em","fontWeight":"800"}],"body-sm":["12px",{"lineHeight":"16px","letterSpacing":"0em","fontWeight":"400"}],"headline-lg":["24px",{"lineHeight":"30px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"-0.015em","fontWeight":"700"}],"label-lg":["14px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"-0.005em","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"22px","letterSpacing":"-0.01em","fontWeight":"500"}]}}}</script></head><body class="bg-background text-on-surface antialiased flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.25)]"></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full pb-10">
+<!-- Search Bar Header Section -->
+<section class="px-4 pt-3 pb-3">
+<div class="relative flex items-center w-full">
+<span class="absolute left-4 material-symbols-outlined text-secondary text-[22px] pointer-events-none select-none">search</span>
+<input autocomplete="off" class="w-full h-12 pl-12 pr-20 bg-surface-container text-on-surface placeholder:text-secondary rounded-full font-body-md text-body-md focus:outline-none focus:bg-surface-container-high transition-colors shadow-inner" id="search-input" placeholder="Artists, songs, podcasts, or genres" spellcheck="false" type="search">
+<div class="absolute right-2.5 flex items-center gap-1">
+<button aria-label="Clear input" class="hidden w-8 h-8 rounded-full bg-surface-container-highest text-on-surface items-center justify-center hover:bg-secondary-container active:scale-90 transition-transform" id="clear-btn" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+<button aria-label="Voice search" class="w-9 h-9 rounded-full bg-transparent text-secondary hover:text-on-surface flex items-center justify-center active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Recent Searches Horizontal Rail -->
+<section class="flex flex-col mt-2 mb-6">
+<div class="flex items-center justify-between px-4 mb-3">
+<h2 class="font-label-lg text-label-lg text-on-surface font-semibold tracking-normal">Recent Searches</h2>
+<button class="font-label-md text-label-md text-secondary hover:text-primary-container transition-colors py-1 cursor-pointer" id="clear-all-recents" type="button">
+        Clear All
+      </button>
+</div>
+<div class="flex items-center gap-2 overflow-x-auto px-4 no-scrollbar" id="recents-rail">
+<div class="recent-pill shrink-0 flex items-center gap-1.5 px-3 py-1.5 bg-[#1e1e24] rounded-full group cursor-pointer hover:bg-surface-container-high transition-colors text-xs border border-white/5">
+<span class="material-symbols-outlined text-[15px] text-secondary">history</span>
+<span class="font-label-md text-label-md text-on-surface">Fred again..</span>
+<button aria-label="Dismiss Fred again.." class="dismiss-pill w-4 h-4 flex items-center justify-center rounded-full text-secondary hover:text-on-surface hover:bg-surface-variant transition-colors ml-0.5" type="button">
+<span class="material-symbols-outlined text-[13px]">close</span>
+</button>
+</div>
+<div class="recent-pill shrink-0 flex items-center gap-1.5 px-3 py-1.5 bg-[#1e1e24] rounded-full group cursor-pointer hover:bg-surface-container-high transition-colors text-xs border border-white/5">
+<span class="material-symbols-outlined text-[15px] text-secondary">history</span>
+<span class="font-label-md text-label-md text-on-surface">Overmono</span>
+<button aria-label="Dismiss Overmono" class="dismiss-pill w-4 h-4 flex items-center justify-center rounded-full text-secondary hover:text-on-surface hover:bg-surface-variant transition-colors ml-0.5" type="button">
+<span class="material-symbols-outlined text-[13px]">close</span>
+</button>
+</div>
+<div class="recent-pill shrink-0 flex items-center gap-1.5 px-3 py-1.5 bg-[#1e1e24] rounded-full group cursor-pointer hover:bg-surface-container-high transition-colors text-xs border border-white/5">
+<span class="material-symbols-outlined text-[15px] text-secondary">history</span>
+<span class="font-label-md text-label-md text-on-surface">Bonobo</span>
+<button aria-label="Dismiss Bonobo" class="dismiss-pill w-4 h-4 flex items-center justify-center rounded-full text-secondary hover:text-on-surface hover:bg-surface-variant transition-colors ml-0.5" type="button">
+<span class="material-symbols-outlined text-[13px]">close</span>
+</button>
+</div>
+<div class="recent-pill shrink-0 flex items-center gap-1.5 px-3 py-1.5 bg-[#1e1e24] rounded-full group cursor-pointer hover:bg-surface-container-high transition-colors text-xs border border-white/5">
+<span class="material-symbols-outlined text-[15px] text-secondary">history</span>
+<span class="font-label-md text-label-md text-on-surface">Electronic</span>
+<button aria-label="Dismiss Electronic" class="dismiss-pill w-4 h-4 flex items-center justify-center rounded-full text-secondary hover:text-on-surface hover:bg-surface-variant transition-colors ml-0.5" type="button">
+<span class="material-symbols-outlined text-[13px]">close</span>
+</button>
+</div>
+<div class="recent-pill shrink-0 flex items-center gap-1.5 px-3 py-1.5 bg-[#1e1e24] rounded-full group cursor-pointer hover:bg-surface-container-high transition-colors text-xs border border-white/5">
+<span class="material-symbols-outlined text-[15px] text-secondary">history</span>
+<span class="font-label-md text-label-md text-on-surface">Deep Focus</span>
+<button aria-label="Dismiss Deep Focus" class="dismiss-pill w-4 h-4 flex items-center justify-center rounded-full text-secondary hover:text-on-surface hover:bg-surface-variant transition-colors ml-0.5" type="button">
+<span class="material-symbols-outlined text-[13px]">close</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Browse All Genres & Moods Bento Grid -->
+
+<!-- Trending Now Section with Numbered Ranking -->
+<section class="px-4 flex flex-col pb-8">
+<div class="flex items-center justify-between mb-3.5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[22px]">trending_up</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Trending Now</h2>
+</div>
+<button class="font-label-md text-label-md text-secondary hover:text-primary-container transition-colors py-1 font-medium" type="button">See All</button>
+</div>
+<!-- Song List Items -->
+<div class="flex flex-col gap-2.5 w-full">
+<!-- 01 Track -->
+<div class="group flex items-center justify-between w-full h-18 p-3 rounded-xl bg-surface-container/80 hover:bg-surface-container-high transition-all cursor-pointer border border-white/[0.04]">
+<div class="flex items-center gap-3.5 min-w-0 pr-2">
+<span class="font-headline-sm text-headline-sm text-primary-container font-bold tabular-nums w-7 text-center select-none shrink-0">01</span>
+<div class="relative w-12 h-12 shrink-0 rounded-lg overflow-hidden bg-surface-container-highest shadow-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Moody electronic music album cover artwork with deep neon green lasers and dark matte shadows in high contrast brutalist layout" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCy0alOqPxyifqlyUYnkWEBqpiQu_OzA4jcGXuLgn14W3fFb_qHpn9YRyA8lqUH-emvAfH6J3527aE4Ho91OVfvnDf7z6MMNiHc0E1cy-nngBq_PLIN1jkRMjuMS3i-vLdSxYgPJnx7nVa28pKg-GhqI-gUoq3_Ptb-zMPVJ-fD-Y3F7jC6dkhic_9diluBFIfVP4Q1tnTHVBEAnr7hsJNKmnjdfule3G0PLHxO-JEjpprqcuT70X7lYg">
+<div class="absolute inset-0 bg-surface-container-lowest/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-on-surface text-[22px]" style="font-variation-settings: &quot;FILL&quot; 1;">play_arrow</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0 justify-center">
+<span class="font-body-lg text-body-lg text-on-surface font-semibold truncate leading-tight group-hover:text-primary-container transition-colors">Rumble</span>
+<span class="font-body-sm text-body-sm text-secondary truncate mt-0.5 leading-snug">Skrillex, Fred again.., Flowdan</span>
+</div>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<span class="font-label-xs text-label-xs text-secondary/80 font-medium tabular-nums">48.2M</span>
+<button aria-label="Track options" class="w-9 h-9 flex items-center justify-center rounded-full text-secondary hover:text-on-surface hover:bg-surface-variant active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- 02 Track -->
+<div class="group flex items-center justify-between w-full h-18 p-3 rounded-xl bg-surface-container/80 hover:bg-surface-container-high transition-all cursor-pointer border border-white/[0.04]">
+<div class="flex items-center gap-3.5 min-w-0 pr-2">
+<span class="font-headline-sm text-headline-sm text-secondary/70 font-bold tabular-nums w-7 text-center select-none shrink-0">02</span>
+<div class="relative w-12 h-12 shrink-0 rounded-lg overflow-hidden bg-surface-container-highest shadow-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Minimalist abstract atmospheric vinyl record sleeve with warm amber spotlight and geometric shadows in dark studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxEfvjhDXRyomDC1U_KBDglJ2ThppLfYYj3KMH81n8dt_FBWso2teSG2Ya6mG1yVxTMvopjFINp_p3fBTGZItQYIVRnPC8vvbMalzwi86hXqw_iIAA81EGI5Z3C7W16ifDNqDLgSHOQlvT6OHfZNfR9n7r2vrVGjfsYLqrVm_dbk4Rax77me8-Q4DbXz6UuLOyqrkQev30go7UmzxM62GEv16dfRev0CZ2nwz7nXaQ81mBUsZQRFE6qA">
+<div class="absolute inset-0 bg-surface-container-lowest/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-on-surface text-[22px]" style="font-variation-settings: &quot;FILL&quot; 1;">play_arrow</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0 justify-center">
+<span class="font-body-lg text-body-lg text-on-surface font-semibold truncate leading-tight group-hover:text-primary-container transition-colors">Good Lies</span>
+<span class="font-body-sm text-body-sm text-secondary truncate mt-0.5 leading-snug">Overmono</span>
+</div>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<span class="font-label-xs text-label-xs text-secondary/80 font-medium tabular-nums">31.7M</span>
+<button aria-label="Track options" class="w-9 h-9 flex items-center justify-center rounded-full text-secondary hover:text-on-surface hover:bg-surface-variant active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- 03 Track -->
+<div class="group flex items-center justify-between w-full h-18 p-3 rounded-xl bg-surface-container/80 hover:bg-surface-container-high transition-all cursor-pointer border border-white/[0.04]">
+<div class="flex items-center gap-3.5 min-w-0 pr-2">
+<span class="font-headline-sm text-headline-sm text-secondary/70 font-bold tabular-nums w-7 text-center select-none shrink-0">03</span>
+<div class="relative w-12 h-12 shrink-0 rounded-lg overflow-hidden bg-surface-container-highest shadow-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Cinematic organic audio landscape visual album art with subtle indigo textures and glowing soundwaves in matte black framing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmmOfVySwTetbyBhUsQLEG_8PZ6zaYCP9uOSi_ccNp0fHBTXa5h0N4EC2QjXuMaxEOSf7WsGAM-BssFqZpr2p67nZ5FYJqaD_-E7p_o4iYq-GX3u8f_1xN5GMCSg2vcdEnG_kp3oYVRKhPouhY7tuar50jTcoh5EToINUHcA8LQFHEkzEj_idOIUG5cOB1mWZfIjtWzlfEKa2HgVAjQQudAbG6bBkRqsspcytzz_K3FkQLdoOLuD3o0w">
+<div class="absolute inset-0 bg-surface-container-lowest/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-on-surface text-[22px]" style="font-variation-settings: &quot;FILL&quot; 1;">play_arrow</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0 justify-center">
+<span class="font-body-lg text-body-lg text-on-surface font-semibold truncate leading-tight group-hover:text-primary-container transition-colors">Shadows</span>
+<span class="font-body-sm text-body-sm text-secondary truncate mt-0.5 leading-snug">Bonobo, Jordan Rakei</span>
+</div>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<span class="font-label-xs text-label-xs text-secondary/80 font-medium tabular-nums">24.5M</span>
+<button aria-label="Track options" class="w-9 h-9 flex items-center justify-center rounded-full text-secondary hover:text-on-surface hover:bg-surface-variant active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- 04 Track -->
+<div class="group flex items-center justify-between w-full h-18 p-3 rounded-xl bg-surface-container/80 hover:bg-surface-container-high transition-all cursor-pointer border border-white/[0.04]">
+<div class="flex items-center gap-3.5 min-w-0 pr-2">
+<span class="font-headline-sm text-headline-sm text-secondary/70 font-bold tabular-nums w-7 text-center select-none shrink-0">04</span>
+<div class="relative w-12 h-12 shrink-0 rounded-lg overflow-hidden bg-surface-container-highest shadow-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Modernist electronic record art with crimson and obsidian geometric shapes, tactile textured paper background and crisp minimalist layout" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9rKGN3LbSP3Opl0hsa4_XsbdGxn_O6dNnO4gxqvi2Ej0ll0Sho3laZ1p2yjOGFCB-u4c3QX0Qvk8DoTyzvdKEP3cSnN2wpbmIv11yEZcAFcjg7q40LKRz_XVvqvyTEQMxq1XDU710OwTVXrT4LY1knt-gMTXJTvWGTj2n9ffONG-R1Qictpa_MuhE0AcBb6guPYhS_zSINn4lnYdVHvyvlYJIKyvmfXhJ_XcYbr4V-_6urkmAQxCJ-Q">
+<div class="absolute inset-0 bg-surface-container-lowest/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-on-surface text-[22px]" style="font-variation-settings: &quot;FILL&quot; 1;">play_arrow</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0 justify-center">
+<span class="font-body-lg text-body-lg text-on-surface font-semibold truncate leading-tight group-hover:text-primary-container transition-colors">Strangers</span>
+<span class="font-body-sm text-body-sm text-secondary truncate mt-0.5 leading-snug">Kenya Grace</span>
+</div>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<span class="font-label-xs text-label-xs text-secondary/80 font-medium tabular-nums">19.8M</span>
+<button aria-label="Track options" class="w-9 h-9 flex items-center justify-center rounded-full text-secondary hover:text-on-surface hover:bg-surface-variant active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  (function initSearchBrowse() {
+    const input = document.getElementById('search-input');
+    const clearBtn = document.getElementById('clear-btn');
+    const recentsRail = document.getElementById('recents-rail');
+    const clearAllBtn = document.getElementById('clear-all-recents');
+
+    if (input && clearBtn) {
+      input.addEventListener('input', (e) => {
+        if (e.target.value.trim().length > 0) {
+          clearBtn.classList.remove('hidden');
+          clearBtn.classList.add('flex');
+        } else {
+          clearBtn.classList.add('hidden');
+          clearBtn.classList.remove('flex');
+        }
+      });
+
+      clearBtn.addEventListener('click', () => {
+        input.value = '';
+        input.focus();
+        clearBtn.classList.add('hidden');
+        clearBtn.classList.remove('flex');
+      });
+    }
+
+    if (recentsRail) {
+      recentsRail.addEventListener('click', (e) => {
+        const dismissBtn = e.target.closest('.dismiss-pill');
+        if (dismissBtn) {
+          e.stopPropagation();
+          const pill = dismissBtn.closest('.recent-pill');
+          if (pill) {
+            pill.remove();
+          }
+        }
+      });
+    }
+
+    if (clearAllBtn && recentsRail) {
+      clearAllBtn.addEventListener('click', () => {
+        recentsRail.innerHTML = '<span class="font-body-sm text-body-sm text-secondary py-1 italic">No recent searches</span>';
+        clearAllBtn.style.display = 'none';
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface-container-low/95 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.35)]" data-active-classes="text-primary-container"><div class="flex items-center justify-around h-16 px-gutter"><a class="flex flex-col items-center justify-center min-w-[56px] h-11 text-secondary hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-xs text-label-xs mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-11 text-secondary hover:text-on-surface transition-colors" data-path="search-browse" href="#"><span class="material-symbols-outlined text-[24px]">search</span><span class="font-label-xs text-label-xs mt-0.5">Search</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-11 text-secondary hover:text-on-surface transition-colors" data-path="your-library" href="#"><span class="material-symbols-outlined text-[24px]">library_music</span><span class="font-label-xs text-label-xs mt-0.5">Library</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-11 text-secondary hover:text-on-surface transition-colors" data-path="now-playing" href="#"><span class="material-symbols-outlined text-[24px]">graphic_eq</span><span class="font-label-xs text-label-xs mt-0.5">Playing</span></a></div></nav>
+
+</body></html>

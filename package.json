@@ -1,0 +1,45 @@
+{
+  "name": "personal-music-player-app",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "lint": "eslint src --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit",
+    "test": "jest"
+  },
+  "dependencies": {
+    "expo": "~50.0.0",
+    "expo-router": "~3.4.0",
+    "expo-file-system": "~16.0.0",
+    "expo-notifications": "~0.27.0",
+    "expo-task-manager": "~11.7.0",
+    "expo-background-fetch": "~11.5.0",
+    "react": "18.2.0",
+    "react-native": "0.73.0",
+    "react-native-gesture-handler": "~2.14.0",
+    "react-native-reanimated": "~3.6.0",
+    "react-native-safe-area-context": "4.8.0",
+    "react-native-screens": "~3.29.0",
+    "@expo/vector-icons": "^14.0.0",
+    "react-native-mmkv": "^2.10.0",
+    "react-native-track-player": "^4.2.0",
+    "music-metadata": "^7.13.0",
+    "mitt": "^3.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@types/react": "~18.2.0",
+    "@types/react-native": "~0.73.0",
+    "typescript": "^5.3.0",
+    "eslint": "^8.56.0",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0",
+    "jest": "^29.7.0",
+    "@testing-library/react-native": "^12.4.0"
+  },
+  "private": true
+}
