@@ -1,0 +1,136 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-inverse-primary: #006e2e;
+  --color-on-tertiary: #4e2600;
+  --color-surface-variant: #353439;
+  --color-error: #ffb4ab;
+  --color-tertiary: #ffddc6;
+  --color-on-error: #690005;
+  --color-primary-container: #10e56a;
+  --color-on-primary-fixed-variant: #005321;
+  --color-primary-fixed-dim: #0ce469;
+  --color-surface-dim: #131317;
+  --color-on-tertiary-fixed-variant: #6b3b10;
+  --color-surface: #131317;
+  --color-on-error-container: #ffdad6;
+  --color-on-background: #e4e1e7;
+  --color-secondary-fixed: #e2e2e2;
+  --color-primary: #6fff91;
+  --color-on-primary-fixed: #002109;
+  --color-on-tertiary-fixed: #2f1400;
+  --color-on-secondary-fixed: #1a1c1c;
+  --color-on-primary: #003915;
+  --color-secondary-fixed-dim: #c6c6c7;
+  --color-on-secondary: #2f3131;
+  --color-surface-tint: #0ce469;
+  --color-on-secondary-container: #b4b5b5;
+  --color-tertiary-fixed-dim: #feb782;
+  --color-secondary: #c6c6c7;
+  --color-on-secondary-fixed-variant: #454747;
+  --color-secondary-container: #454747;
+  --color-on-surface-variant: #bacbb8;
+  --color-inverse-on-surface: #303034;
+  --color-surface-container-highest: #353439;
+  --color-surface-container-low: #1b1b1f;
+  --color-on-tertiary-container: #79471b;
+  --color-on-surface: #e4e1e7;
+  --color-outline-variant: #3c4a3c;
+  --color-primary-fixed: #67ff8d;
+  --color-surface-container: #1f1f23;
+  --color-surface-container-lowest: #0e0e12;
+  --color-inverse-surface: #e4e1e7;
+  --color-surface-container-high: #2a292e;
+  --color-tertiary-fixed: #ffdcc4;
+  --color-background: #131317;
+  --color-outline: #859583;
+  --color-error-container: #93000a;
+  --color-tertiary-container: #ffb883;
+  --color-on-primary-container: #006128;
+  --color-surface-bright: #39393d;
+
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #131317;
+    color: #e4e1e7;
+    font-family: var(--font-sans);
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  user-select: none;
+}
+
+.icon-filled {
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+@keyframes eq-bar-1 {
+  0%, 100% { transform: scaleY(0.45); }
+  50% { transform: scaleY(1); }
+}
+@keyframes eq-bar-2 {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(0.35); }
+}
+@keyframes eq-bar-3 {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(0.9); }
+}
+
+.eq-animate-1 {
+  transform-origin: bottom;
+  animation: eq-bar-1 0.9s ease-in-out infinite;
+}
+.eq-animate-2 {
+  transform-origin: bottom;
+  animation: eq-bar-2 0.75s ease-in-out infinite;
+}
+.eq-animate-3 {
+  transform-origin: bottom;
+  animation: eq-bar-3 1.05s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eq-animate-1,
+  .eq-animate-2,
+  .eq-animate-3 {
+    animation: none;
+  }
+}
